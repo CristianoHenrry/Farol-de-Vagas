@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: farol_de_vagas
