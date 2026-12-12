@@ -12,7 +12,7 @@ public class GreenhouseCliente {
        this.restClient = builder.build();
     }
 
-    RespostaVagasGreenhouse buscarVagas(String boardToken){
+    public RespostaVagasGreenhouse buscarVagas(String boardToken){
            return restClient.get()
                    .uri("https://boards-api.greenhouse.io/v1/boards/{boardToken}/jobs", boardToken)
                    .retrieve()
